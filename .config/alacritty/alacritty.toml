@@ -1,0 +1,46 @@
+[cursor.style]
+blinking = "Always"
+shape = "beam"
+
+[env]
+TERM = "xterm-256color"
+
+[font]
+size = 12
+	[font.normal]
+        family = "JetBrainsMono Nerd Font"
+        style = "Regular"
+
+	[font.bold]
+        family = "JetBrainsMono Nerd Font"
+        style = "Bold"
+
+	[font.italic]
+        family = "JetBrainsMono Nerd Font"
+        style = "Italic"
+
+[[ keyboard.bindings ]]
+action = "SpawnNewInstance"
+key = "T"
+mods = "Control"
+ 
+[window]
+decorations = "none"
+  [window.dimensions]
+  columns = 160
+  lines = 80  
+
+  [window.padding]
+  x = 10
+  y = 10   
+
+[bell]
+animation = "Ease"
+
+[general]
+live_config_reload = true
+working_directory = "none"
+
+import = [
+    "~/.config/alacritty/themes/ashes.toml"
+]
